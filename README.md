@@ -5,7 +5,7 @@
 Data and analyses associated with this project.  
 
 ## Experiment description  
-16S and ITS rRNA sequence analysis was used to characterize bacterial and fungal communities of Triticum aestivum leaves and leaves of plants near focal fields collected from 7 sites in North Carolina, USA. We analyzed community assembly based on host and sampling month, and source-sink dynamics between wheat and adjacent plants.  
+16S and ITS rRNA sequence analysis was used to characterize bacterial and fungal communities of wheat (*Triticum aestivum*) leaves and leaves of plants near focal fields collected from 7 sites in North Carolina, USA. We analyzed drivers of microbial community assembly and source-sink dynamics between wheat and adjacent plants.  
 
 ## File list  
  ASV_counts_lulu_b.csv.zip  
