@@ -31,11 +31,17 @@ Data and analyses associated with this project.
 ### Data  
 
  ASV_counts_lulu_b.csv.zip + ASV_counts_lulu_f.csv.zip - ASV tables for bacterial and fungal communities after curation using mumu  
+ 
  ASV_taxonomy_lulu_b.csv + ASV_taxonomy_lulu_f.csv - Table of taxonomic assignments for each ASV  
+ 
  ASVs_noCtls_b.fa.zip + ASVs_noCtls_f.fa - Sequence for each ASV used for taxonomic assignments  
+ 
  ISDs_b.fasta + ISDs_f.fasta - Sequences of synthetic internal standards used for normalization  
+ 
  isd_match_list_b.txt + isd_match_list_f.txt - List of synthetic internal standard taxa for removal  
+ 
  MATRIX22_16S_samdf.csv + MATRIX22_ITS_samdf.csv - Sample data tables containing information for each sample including plot, host, soil, and climate properties.   
+ 
  sourcesink_b.zip + sourcesink_f.zip - Bacterial and fungal ASV tables and metadata formatted for SourceTracker analyses  
 
 ### Scripts and analyses  
